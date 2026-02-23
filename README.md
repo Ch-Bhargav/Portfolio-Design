@@ -118,16 +118,6 @@ Follow the prompts and your site will be live.
 
 ---
 
-## 🙋‍♂️ Author
-
-**Rudrana**
-Cybersecurity Enthusiast • Web Developer • Hobby Writer
-
-- GitHub: [https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Portfolio: _Add your link_
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome.
