@@ -1,16 +1,6 @@
-Got you. Here is the **single continuous README.md file** with no extra segmentation. Copy everything below into your `README.md`.
-
-```md
 # 🚀 Rudrana Portfolio
 
 A modern, fast, and responsive personal portfolio built with **Next.js** and customized by **Rudrana** to showcase projects, skills, and experiments in web development and cybersecurity.
-
----
-
-## 🔥 Live Demo
-
-🌐 **Portfolio:** _Add your deployed link here_  
-Example: https://your-portfolio.vercel.app
 
 ---
 
@@ -36,7 +26,6 @@ Example: https://your-portfolio.vercel.app
 ---
 
 ## 📂 Project Structure
-```
 
 .
 ├── public/ # Static assets
@@ -46,18 +35,9 @@ Example: https://your-portfolio.vercel.app
 ├── package.json
 └── README.md
 
-````
-
 ---
 
-## 🚀 Getting Started
-
-### 1️⃣ Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
-````
+# 🚀 Getting Started
 
 ### 2️⃣ Install dependencies
 
